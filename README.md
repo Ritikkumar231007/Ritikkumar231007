@@ -1,10 +1,35 @@
-I'm Ritik, a complete beginner in open source.
+👋 Hey, I'm Ritik Kumar!
 
-Just starting my journey in 2026 with the goal of contributing to Google Summer of Code for the first time. No fancy projects yet—just a lot of enthusiasm, coffee, and "good first issue" PRs.
+🚀 Aspiring Open Source Contributor | Future GSoC Developer | CSE Student
 
-Current focus:
+Building in public. Learning by contributing. Growing one commit at a time.
 
-Getting better at Git/GitHub
-Contributing small fixes and docs
-Preparing strong proposals for GSoC orgs
-Learning in public—if you're a fellow beginner, let's connect! 🚀
+I'm a beginner in the open-source world, starting my journey in 2026 with one big goal: Google Summer of Code (GSoC).
+
+No massive projects or years of experience yet — just curiosity, consistency, coffee ☕, and the willingness to learn by building real things.
+
+I'm exploring open source, connecting with developers, fixing bugs, improving documentation, and turning every good first issue into a learning opportunity.
+
+🎯 2026 Mission
+
+🌱 Build strong foundations in Git & GitHub.
+
+🔧 Make meaningful open-source contributions.
+
+🐛 Solve bugs and improve project documentation.
+
+🤝 Connect with maintainers and fellow developers.
+
+📚 Understand real-world development workflows.
+
+🏆 Work towards my first Google Summer of Code (GSoC) acceptance.
+
+🛠️ Currently Exploring
+
+Languages: C, Python
+
+Tools: Git, GitHub, VS Code, Linux
+
+Learning: Open Source, DSA, Python Development
+
+Interests: AI/ML, Open Source, Software Engineering
