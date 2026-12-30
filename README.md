@@ -4,13 +4,13 @@
 
 Building in public. Learning by contributing. Growing one commit at a time.
 
-I'm a beginner in the open-source world, starting my journey in 2026 with one big goal: Google Summer of Code (GSoC).
+I'm a beginner in the open-source world, starting my journey in 2027 with one big goal: Google Summer of Code (GSoC).
 
 No massive projects or years of experience yet — just curiosity, consistency, coffee ☕, and the willingness to learn by building real things.
 
 I'm exploring open source, connecting with developers, fixing bugs, improving documentation, and turning every good first issue into a learning opportunity.
 
-🎯 2026 Mission
+🎯 2027 Mission
 
 🌱 Build strong foundations in Git & GitHub.
 
@@ -26,7 +26,7 @@ I'm exploring open source, connecting with developers, fixing bugs, improving do
 
 🛠️ Currently Exploring
 
-Languages: C, Python
+Languages: java, Python
 
 Tools: Git, GitHub, VS Code, Linux
 
